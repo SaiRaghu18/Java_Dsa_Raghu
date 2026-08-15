@@ -1,7 +1,7 @@
 
 # 💻 DSAWithJava
 
-Welcome to **DSAWithJava** — a structured and comprehensive collection of Java programs covering everything from **Java fundamentals** to advanced **Data Structures and Algorithms**.
+Welcome to **Java_Dsa_Raghu** — a structured and comprehensive collection of Java programs covering everything from **Java fundamentals** to advanced **Data Structures and Algorithms**.
 
 This repository is designed to help learners, job seekers, and competitive programmers strengthen their DSA skills using Java, with well-documented solutions, problem statements, and explanations for each topic.
 
@@ -130,7 +130,7 @@ java FileName
 
 **Harshit Yadav**  
 📍 Passionate about DSA, Java, Web Development, and AI  
-🔗 GitHub: [@harshityadav-7](https://github.com/harshityadav-7)  
+🔗 GitHub: ([https://github.com/SaiRaghu18](https://github.com/SaiRaghu18))
 
 ---
 
